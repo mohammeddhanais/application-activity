@@ -4,7 +4,7 @@
 
 Built for the "Build Your Take on a Handshake Feature" project. All students, recruiters, companies, jobs and numbers are made up. Not made or endorsed by Handshake.
 
-**Live:** ADD-YOUR-LIVE-LINK
+**Live:https://mohammeddhanais.github.io/application-activity/
 
 ![My jobs with the new Activity column and detail panel](docs/screenshot.png)
 
