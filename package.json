@@ -1,0 +1,8 @@
+{
+  "name": "application-activity",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unofficial prototype: shows students what has happened to each application and what to do next. Made-up data.",
+  "scripts": { "test": "node --test tests/status.test.js" },
+  "engines": { "node": ">=20" }
+}
